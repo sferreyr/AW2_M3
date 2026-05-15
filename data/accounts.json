@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "email": "test@test.com",
+    "nombre": "TestUser",
+    "apellido": "Apellido",
+    "fechaNacimiento": "2025-11-01",
+    "domicilio": "Calle Falsa 123",
+    "password": "password123"
+  },
+  {
+    "id": 2,
+    "email": "test2@test.com",
+    "nombre": "TestUser2",
+    "apellido": "Apellido",
+    "fechaNacimiento": "2025-11-01",
+    "domicilio": "Calle Falsa 123",
+    "password": "password123"
+  },
+  {
+    "id": 3,
+    "nombre": "test12",
+    "apellido": "test12",
+    "email": "taste@taste.com",
+    "password": "test12",
+    "fechaNacimiento": "1994-02-02",
+    "domicilio": "test"
+  },
+  {
+    "id": 4,
+    "nombre": "test",
+    "apellido": "test",
+    "email": "finaltest@test.com",
+    "password": "test12",
+    "fechaNacimiento": "3123-12-21",
+    "domicilio": "test"
+  }
+ 
+]

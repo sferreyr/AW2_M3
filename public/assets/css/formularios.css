@@ -1,0 +1,85 @@
+     body {
+         font-family: sans-serif;
+         background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+
+         align-items: center;
+         text-align: center;
+         border-radius: 5%;
+         display: flex;
+         flex-direction: column;
+     }
+
+
+
+     form {
+         background-color: #fff;
+         padding: 20px 30px;
+         border-radius: 10px;
+         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+         width: 350px;
+     }
+
+     h2 {
+         text-align: center;
+         margin-bottom: 20px;
+         color: #333;
+     }
+
+     label {
+         display: block;
+         margin-top: 10px;
+         font-weight: bold;
+     }
+
+     input,
+     select {
+         width: 100%;
+         padding: 8px;
+         margin-top: 5px;
+         border: 1px solid #ccc;
+         border-radius: 5px;
+     }
+
+     input[type="submit"] {
+         background-color: #4CAF50;
+         color: white;
+         border: none;
+         cursor: pointer;
+         margin-top: 15px;
+         font-size: 16px;
+     }
+
+     /* Hover sirve para resaltar al pasar mouse por encima*/
+     input[type="submit"]:hover {
+         background-color: #45a049;
+     }
+
+     button {
+         background-color: #4CAF50;
+         color: white;
+         border: none;
+         cursor: pointer;
+         margin-top: 15px;
+         font-size: 16px;
+     }
+
+     /* Hover sirve para resaltar al pasar mouse por encima*/
+     button:hover {
+         background-color: #45a049;
+
+     }
+
+     /* Carousel imagen regulada */
+     .carousel-item img {
+         height: 500px;
+         width: 100%;
+  object-fit: cover;          /* Recorta la imagen sin deformarla */
+  object-position: center;    /* Centra el recorte */
+     }
+
+     /* footer siempre abajo */
+     footer {
+         margin-top: auto;
+         width: 100%;
+         text-align: center;
+     }
